@@ -1743,8 +1743,17 @@ var ptx_lunr_docs = [
   "url": "activities-35.html",
   "type": "Worksheet",
   "number": "",
-  "title": "LT 12 Inverse Function Introduction",
-  "body": " LT 12 Inverse Function Introduction    Introduct Inverse Functions.    Learn to find inverse functions for linear functions.    Learn to find inverse functions for exponential functions.      When a foreigner visits the U.S., they may want to be able to comfortably convert between Metric and Imperial temperatures. Yo u are told to convert to Fahrenheit temperature to Celsius, first subtract 32, then multiply the result by   Fill in the table to covert the Fahrenheigt temperatures to Celsius temperatures.   width=60% halign=\"center\"  width=70%   Fahrenheit  Celsius    32     32     50     68     80.6         Write a function whose input is is the temperature in Fahrenheit degrees, and whose output is the temperature in Celsius degrees.      What type of function is (Linear, Expoential, or Quadratic)?      Enter your table and equation into Desmos. Does the graph agree with your choice of function?      Now, you are in Canada and want to convert Celsius temperatures to Fahrenheit. Write a sentence like the one explaining how to convert Fahrenheit to Celsuius, that can help you convert from Celsius degrss to Fahrenhet.  Fill in the table to covert Celsius to Fahrenheit degrees.  Fahrenheit to Celsius   width=60% halign=\"center\"  width=70%   Celsius  Fahrenheit    -5     0     10     20     27         Write a function whose input is is the temperature in Celsius degrees, and whose output is the temperature in Fahrenheit degrees.      What do you observe from the data in the tables above?      Go back to Desmos and enter a new table with the Celsius to Fahrenheit data. Does the graph agree with your choice of function?      Plot the line along with your two equations. What do you notice about relationship between the the graphs of and and the line     "
+  "title": "LT 12 Exponentials and Logs as Inverses",
+  "body": " LT 12 Exponentials and Logs as Inverses     Recognize exponentials and log graphs as inverses    Use log properties to evaluate logs.    Convert between exponentials and logs (both ways).       Reveiwing Inverses:  We know that the domain of is the _____________ of .  We know that the range of is the ____________ of .  We know if contains the point (3, -7), then the inverse point on is (_____,_____).  We know that inverses \"undo\" each other. Such as addition undoing ________ and division undoing ___________.      We will be graphing equations in Desmos, and creating a rough sketch on the grid provided. Enter the equations given and determine if they are inverse equations. Always have the line graphed.     Graph and . Are the two equations inverses? Explain your thinking.   2x2 blank grid       Graph and . Are the two equations inverses? Explain your thinking.   2x2 blank grid       Graph and . log(x) Are the two equations inverses? Explain your thinking.   2x2 blank grid       Graph and .(write the equation y=log_4(x)) Are the two equations inverses? Explain your thinking.   2x2 blank grid       Graph and . Are the two equations inverses? Explain your thinking.   2x2 blank grid        Use the following properties to evaluate the logs. Remember: Logs are _______________.        Use what you know about exponent properties to explain why this is true.         Use what you know about exponent properties to explain why this is true.         Use what you know about exponent properties to explain why this is true.      Evaluate the log       Evaluate the log       Evaluate the log       Evaluate the log        The most important phrase in learning logs is _______ are _________________.  Keeping this in mind, convert these logs and exponentials.      as a log:       as a natural log:       as an exponential:       as an exponential:     "
+},
+{
+  "id": "activities-35-2",
+  "level": "2",
+  "url": "activities-35.html#activities-35-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "   Recognize exponentials and log graphs as inverses    Use log properties to evaluate logs.    Convert between exponentials and logs (both ways).    "
 },
 {
   "id": "activities-35-3",
@@ -1753,16 +1762,34 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  When a foreigner visits the U.S., they may want to be able to comfortably convert between Metric and Imperial temperatures. Yo u are told to convert to Fahrenheit temperature to Celsius, first subtract 32, then multiply the result by   Fill in the table to covert the Fahrenheigt temperatures to Celsius temperatures.   width=60% halign=\"center\"  width=70%   Fahrenheit  Celsius    32     32     50     68     80.6      "
+  "body": "  Reveiwing Inverses:  We know that the domain of is the _____________ of .  We know that the range of is the ____________ of .  We know if contains the point (3, -7), then the inverse point on is (_____,_____).  We know that inverses \"undo\" each other. Such as addition undoing ________ and division undoing ___________.   "
 },
 {
-  "id": "activities-35-7",
+  "id": "activities-35-4",
   "level": "2",
-  "url": "activities-35.html#activities-35-7",
+  "url": "activities-35.html#activities-35-4",
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
-  "body": "  Now, you are in Canada and want to convert Celsius temperatures to Fahrenheit. Write a sentence like the one explaining how to convert Fahrenheit to Celsuius, that can help you convert from Celsius degrss to Fahrenhet.  Fill in the table to covert Celsius to Fahrenheit degrees.  Fahrenheit to Celsius   width=60% halign=\"center\"  width=70%   Celsius  Fahrenheit    -5     0     10     20     27      "
+  "body": "  We will be graphing equations in Desmos, and creating a rough sketch on the grid provided. Enter the equations given and determine if they are inverse equations. Always have the line graphed.     Graph and . Are the two equations inverses? Explain your thinking.   2x2 blank grid       Graph and . Are the two equations inverses? Explain your thinking.   2x2 blank grid       Graph and . log(x) Are the two equations inverses? Explain your thinking.   2x2 blank grid       Graph and .(write the equation y=log_4(x)) Are the two equations inverses? Explain your thinking.   2x2 blank grid       Graph and . Are the two equations inverses? Explain your thinking.   2x2 blank grid     "
+},
+{
+  "id": "activities-35-5",
+  "level": "2",
+  "url": "activities-35.html#activities-35-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Use the following properties to evaluate the logs. Remember: Logs are _______________.        Use what you know about exponent properties to explain why this is true.         Use what you know about exponent properties to explain why this is true.         Use what you know about exponent properties to explain why this is true.      Evaluate the log       Evaluate the log       Evaluate the log       Evaluate the log     "
+},
+{
+  "id": "activities-35-6",
+  "level": "2",
+  "url": "activities-35.html#activities-35-6",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  The most important phrase in learning logs is _______ are _________________.  Keeping this in mind, convert these logs and exponentials.      as a log:       as a natural log:       as an exponential:       as an exponential:    "
 },
 {
   "id": "activities-36",
@@ -1842,44 +1869,26 @@ var ptx_lunr_docs = [
   "url": "activities-37.html",
   "type": "Worksheet",
   "number": "",
-  "title": "LT 12 Log Rolling",
-  "body": " LT 12 Log Rolling    circle of log equations     (Can you draw a line to the equations that are equivalent?)  Use Desmos to evaluate each exponential and log equation to find the numerical value for x and place it on the iine   Systems Parmaeters  width=50% halign=\"center\"  width=50%   _______________________    ______________  _______________________        _______________________    _____________  _______________________    _____________    _______________________    _____________  _______________________    _____________    _______________________    _____________  _______________________    _____________    _______________________    _____________  _______________________    _____________    _______________________    _____________  _______________________    _______________________    _______________________    _____________  _______________________    _______________________          Make a list of the equaivalences. Be sure to write out the equation.(there may be more rows than needed for a given equation).                                                                                                     Use your results to generalize your findings for the following properties.      then (_____) = (_____).              Define a logarithmic function by filling in the blanks:   A logarithmic function is the ______________ of an _________________ function.  A log is an _____________.    "
+  "title": "LT 12 Inverse Function Introduction",
+  "body": " LT 12 Inverse Function Introduction    Introduct Inverse Functions.    Learn to find inverse functions for linear functions.    Learn to find inverse functions for exponential functions.      When a foreigner visits the U.S., they may want to be able to comfortably convert between Metric and Imperial temperatures. Yo u are told to convert to Fahrenheit temperature to Celsius, first subtract 32, then multiply the result by   Fill in the table to covert the Fahrenheigt temperatures to Celsius temperatures.   width=60% halign=\"center\"  width=70%   Fahrenheit  Celsius    32     32     50     68     80.6         Write a function whose input is is the temperature in Fahrenheit degrees, and whose output is the temperature in Celsius degrees.      What type of function is (Linear, Expoential, or Quadratic)?      Enter your table and equation into Desmos. Does the graph agree with your choice of function?      Now, you are in Canada and want to convert Celsius temperatures to Fahrenheit. Write a sentence like the one explaining how to convert Fahrenheit to Celsuius, that can help you convert from Celsius degrss to Fahrenhet.  Fill in the table to covert Celsius to Fahrenheit degrees.  Fahrenheit to Celsius   width=60% halign=\"center\"  width=70%   Celsius  Fahrenheit    -5     0     10     20     27         Write a function whose input is is the temperature in Celsius degrees, and whose output is the temperature in Fahrenheit degrees.      What do you observe from the data in the tables above?      Go back to Desmos and enter a new table with the Celsius to Fahrenheit data. Does the graph agree with your choice of function?      Plot the line along with your two equations. What do you notice about relationship between the the graphs of and and the line     "
 },
 {
-  "id": "activities-37-2-2",
+  "id": "activities-37-3",
   "level": "2",
-  "url": "activities-37.html#activities-37-2-2",
+  "url": "activities-37.html#activities-37-3",
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  (Can you draw a line to the equations that are equivalent?)  Use Desmos to evaluate each exponential and log equation to find the numerical value for x and place it on the iine   Systems Parmaeters  width=50% halign=\"center\"  width=50%   _______________________    ______________  _______________________        _______________________    _____________  _______________________    _____________    _______________________    _____________  _______________________    _____________    _______________________    _____________  _______________________    _____________    _______________________    _____________  _______________________    _____________    _______________________    _____________  _______________________    _______________________    _______________________    _____________  _______________________    _______________________     "
+  "body": "  When a foreigner visits the U.S., they may want to be able to comfortably convert between Metric and Imperial temperatures. Yo u are told to convert to Fahrenheit temperature to Celsius, first subtract 32, then multiply the result by   Fill in the table to covert the Fahrenheigt temperatures to Celsius temperatures.   width=60% halign=\"center\"  width=70%   Fahrenheit  Celsius    32     32     50     68     80.6      "
 },
 {
-  "id": "activities-37-3-1",
+  "id": "activities-37-7",
   "level": "2",
-  "url": "activities-37.html#activities-37-3-1",
+  "url": "activities-37.html#activities-37-7",
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
-  "body": "  Make a list of the equaivalences. Be sure to write out the equation.(there may be more rows than needed for a given equation).                                                                                                  "
-},
-{
-  "id": "activities-37-3-2",
-  "level": "2",
-  "url": "activities-37.html#activities-37-3-2",
-  "type": "Worksheet Exercise",
-  "number": "3",
-  "title": "",
-  "body": "  Use your results to generalize your findings for the following properties.      then (_____) = (_____).           "
-},
-{
-  "id": "activities-37-3-3",
-  "level": "2",
-  "url": "activities-37.html#activities-37-3-3",
-  "type": "Worksheet Exercise",
-  "number": "4",
-  "title": "",
-  "body": "  Define a logarithmic function by filling in the blanks:   A logarithmic function is the ______________ of an _________________ function.  A log is an _____________.  "
+  "body": "  Now, you are in Canada and want to convert Celsius temperatures to Fahrenheit. Write a sentence like the one explaining how to convert Fahrenheit to Celsuius, that can help you convert from Celsius degrss to Fahrenhet.  Fill in the table to covert Celsius to Fahrenheit degrees.  Fahrenheit to Celsius   width=60% halign=\"center\"  width=70%   Celsius  Fahrenheit    -5     0     10     20     27      "
 },
 {
   "id": "activities-38",
@@ -1887,53 +1896,44 @@ var ptx_lunr_docs = [
   "url": "activities-38.html",
   "type": "Worksheet",
   "number": "",
-  "title": "LT 12 Exponentials and Logs as Inverses",
-  "body": " LT 12 Exponentials and Logs as Inverses     Recognize exponentials and log graphs as inverses    Use log properties to evaluate logs.    Convert between exponentials and logs (both ways).       Reveiwing Inverses:  We know that the domain of is the _____________ of .  We know that the range of is the ____________ of .  We know if contains the point (3, -7), then the inverse point on is (_____,_____).  We know that inverses \"undo\" each other. Such as addition undoing ________ and division undoing ___________.      We will be graphing equations in Desmos, and creating a rough sketch on the grid provided. Enter the equations given and determine if they are inverse equations. Always have the line graphed.     Graph and . Are the two equations inverses? Explain your thinking.   2x2 blank grid       Graph and . Are the two equations inverses? Explain your thinking.   2x2 blank grid       Graph and . log(x) Are the two equations inverses? Explain your thinking.   2x2 blank grid       Graph and .(write the equation y=log_4(x)) Are the two equations inverses? Explain your thinking.   2x2 blank grid       Graph and . Are the two equations inverses? Explain your thinking.   2x2 blank grid        Use the following properties to evaluate the logs. Remember: Logs are _______________.        Use what you know about exponent properties to explain why this is true.         Use what you know about exponent properties to explain why this is true.         Use what you know about exponent properties to explain why this is true.      Evaluate the log       Evaluate the log       Evaluate the log       Evaluate the log        The most important phrase in learning logs is _______ are _________________.  Keeping this in mind, convert these logs and exponentials.      as a log:       as a natural log:       as an exponential:       as an exponential:     "
+  "title": "LT 12 Log Rolling",
+  "body": " LT 12 Log Rolling    circle of log equations     (Can you draw a line to the equations that are equivalent?)  Use Desmos to evaluate each exponential and log equation to find the numerical value for x and place it on the iine   Systems Parmaeters  width=50% halign=\"center\"  width=50%   _______________________    ______________  _______________________        _______________________    _____________  _______________________    _____________    _______________________    _____________  _______________________    _____________    _______________________    _____________  _______________________    _____________    _______________________    _____________  _______________________    _____________    _______________________    _____________  _______________________    _______________________    _______________________    _____________  _______________________    _______________________          Make a list of the equaivalences. Be sure to write out the equation.(there may be more rows than needed for a given equation).                                                                                                     Use your results to generalize your findings for the following properties.      then (_____) = (_____).              Define a logarithmic function by filling in the blanks:   A logarithmic function is the ______________ of an _________________ function.  A log is an _____________.    "
 },
 {
-  "id": "activities-38-2",
+  "id": "activities-38-2-2",
   "level": "2",
-  "url": "activities-38.html#activities-38-2",
-  "type": "Objectives",
-  "number": "",
-  "title": "",
-  "body": "   Recognize exponentials and log graphs as inverses    Use log properties to evaluate logs.    Convert between exponentials and logs (both ways).    "
-},
-{
-  "id": "activities-38-3",
-  "level": "2",
-  "url": "activities-38.html#activities-38-3",
+  "url": "activities-38.html#activities-38-2-2",
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  Reveiwing Inverses:  We know that the domain of is the _____________ of .  We know that the range of is the ____________ of .  We know if contains the point (3, -7), then the inverse point on is (_____,_____).  We know that inverses \"undo\" each other. Such as addition undoing ________ and division undoing ___________.   "
+  "body": "  (Can you draw a line to the equations that are equivalent?)  Use Desmos to evaluate each exponential and log equation to find the numerical value for x and place it on the iine   Systems Parmaeters  width=50% halign=\"center\"  width=50%   _______________________    ______________  _______________________        _______________________    _____________  _______________________    _____________    _______________________    _____________  _______________________    _____________    _______________________    _____________  _______________________    _____________    _______________________    _____________  _______________________    _____________    _______________________    _____________  _______________________    _______________________    _______________________    _____________  _______________________    _______________________     "
 },
 {
-  "id": "activities-38-4",
+  "id": "activities-38-3-1",
   "level": "2",
-  "url": "activities-38.html#activities-38-4",
+  "url": "activities-38.html#activities-38-3-1",
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
-  "body": "  We will be graphing equations in Desmos, and creating a rough sketch on the grid provided. Enter the equations given and determine if they are inverse equations. Always have the line graphed.     Graph and . Are the two equations inverses? Explain your thinking.   2x2 blank grid       Graph and . Are the two equations inverses? Explain your thinking.   2x2 blank grid       Graph and . log(x) Are the two equations inverses? Explain your thinking.   2x2 blank grid       Graph and .(write the equation y=log_4(x)) Are the two equations inverses? Explain your thinking.   2x2 blank grid       Graph and . Are the two equations inverses? Explain your thinking.   2x2 blank grid     "
+  "body": "  Make a list of the equaivalences. Be sure to write out the equation.(there may be more rows than needed for a given equation).                                                                                                  "
 },
 {
-  "id": "activities-38-5",
+  "id": "activities-38-3-2",
   "level": "2",
-  "url": "activities-38.html#activities-38-5",
+  "url": "activities-38.html#activities-38-3-2",
   "type": "Worksheet Exercise",
   "number": "3",
   "title": "",
-  "body": "  Use the following properties to evaluate the logs. Remember: Logs are _______________.        Use what you know about exponent properties to explain why this is true.         Use what you know about exponent properties to explain why this is true.         Use what you know about exponent properties to explain why this is true.      Evaluate the log       Evaluate the log       Evaluate the log       Evaluate the log     "
+  "body": "  Use your results to generalize your findings for the following properties.      then (_____) = (_____).           "
 },
 {
-  "id": "activities-38-6",
+  "id": "activities-38-3-3",
   "level": "2",
-  "url": "activities-38.html#activities-38-6",
+  "url": "activities-38.html#activities-38-3-3",
   "type": "Worksheet Exercise",
   "number": "4",
   "title": "",
-  "body": "  The most important phrase in learning logs is _______ are _________________.  Keeping this in mind, convert these logs and exponentials.      as a log:       as a natural log:       as an exponential:       as an exponential:    "
+  "body": "  Define a logarithmic function by filling in the blanks:   A logarithmic function is the ______________ of an _________________ function.  A log is an _____________.  "
 },
 {
   "id": "activities-39",
@@ -1941,17 +1941,53 @@ var ptx_lunr_docs = [
   "url": "activities-39.html",
   "type": "Worksheet",
   "number": "",
-  "title": "LT 9 Graph Fill-in-the-Blanks",
-  "body": " LT 9 Graph Fill-in-the-Blanks    Fill in the missing parts of the table.   Systems Parmaeters  width=\"1 in\"\" halign=\"left\"  width=\"1.1 in\" halign=\"center\"  width=\"1.1 in\" halign=\"center\"  width=\"2 in\" halign=\"center\"  width=\"1 in\" halign=\"center\"   Equation  Graph  Table  Incr\/Decr by factor of:  y-int.         exponential growth graph                        "
+  "title": "LT 15 Introduction to Logarithms",
+  "body": " LT 15 Introduction to Logarithms    is equivalent to .  The logarithm is the inverse of the exponential function.  The logarithm is the exponent to which the base must be raised to produce a given number.  For example, because .     First evaluate the log equation using Desmos when needed. Then complete the rest of each row.         Logarithm  Base  Argument (answer of an exponential)  Exponential Form    _________       _________       _________       =_________       =_________       =_________ (common log)       =_______________ (natural log)          Use the following properties to evaluate the logs. Remember: Logs are _______________.        Use what you know about exponent properties to explain why this is true.         Use what you know about exponent properties to explain why this is true.         Use what you know about exponent properties to explain why this is true.        Evaluate the following logs.                                  Convert from an exponential to a log.                             The most important phrase in learning logs are _________________.  Keeping in mind that logs are exponents, convert these exponentials to logs.      as a log:       as a natural log:       as an exponential:       as an exponential:      "
 },
 {
-  "id": "activities-39-2",
+  "id": "activities-39-3",
   "level": "2",
-  "url": "activities-39.html#activities-39-2",
+  "url": "activities-39.html#activities-39-3",
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  Fill in the missing parts of the table.   Systems Parmaeters  width=\"1 in\"\" halign=\"left\"  width=\"1.1 in\" halign=\"center\"  width=\"1.1 in\" halign=\"center\"  width=\"2 in\" halign=\"center\"  width=\"1 in\" halign=\"center\"   Equation  Graph  Table  Incr\/Decr by factor of:  y-int.         exponential growth graph                       "
+  "body": "  First evaluate the log equation using Desmos when needed. Then complete the rest of each row.         Logarithm  Base  Argument (answer of an exponential)  Exponential Form    _________       _________       _________       =_________       =_________       =_________ (common log)       =_______________ (natural log)       "
+},
+{
+  "id": "activities-39-4",
+  "level": "2",
+  "url": "activities-39.html#activities-39-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Use the following properties to evaluate the logs. Remember: Logs are _______________.        Use what you know about exponent properties to explain why this is true.         Use what you know about exponent properties to explain why this is true.         Use what you know about exponent properties to explain why this is true.    "
+},
+{
+  "id": "activities-39-5-1",
+  "level": "2",
+  "url": "activities-39.html#activities-39-5-1",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Evaluate the following logs.                               "
+},
+{
+  "id": "activities-39-5-2",
+  "level": "2",
+  "url": "activities-39.html#activities-39-5-2",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Convert from an exponential to a log.                        "
+},
+{
+  "id": "activities-39-6-1",
+  "level": "2",
+  "url": "activities-39.html#activities-39-6-1",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  The most important phrase in learning logs are _________________.  Keeping in mind that logs are exponents, convert these exponentials to logs.      as a log:       as a natural log:       as an exponential:       as an exponential:    "
 },
 {
   "id": "activities-40",
@@ -1959,53 +1995,26 @@ var ptx_lunr_docs = [
   "url": "activities-40.html",
   "type": "Worksheet",
   "number": "",
-  "title": "LT 15 Introduction to Logarithms",
-  "body": " LT 15 Introduction to Logarithms    is equivalent to .  The logarithm is the inverse of the exponential function.  The logarithm is the exponent to which the base must be raised to produce a given number.  For example, because .     First evaluate the log equation using Desmos when needed. Then complete the rest of each row.         Logarithm  Base  Argument (answer of an exponential)  Exponential Form    _________       _________       _________       =_________       =_________       =_________ (common log)       =_______________ (natural log)          Use the following properties to evaluate the logs. Remember: Logs are _______________.        Use what you know about exponent properties to explain why this is true.         Use what you know about exponent properties to explain why this is true.         Use what you know about exponent properties to explain why this is true.        Evaluate the following logs.                                  Convert from an exponential to a log.                             The most important phrase in learning logs are _________________.  Keeping in mind that logs are exponents, convert these exponentials to logs.      as a log:       as a natural log:       as an exponential:       as an exponential:      "
+  "title": "LT 16 Discovery Quadratic Apps",
+  "body": " LT 16 Discovery Quadratic Apps    If your income level is less than a certain amount called the poverty threshold, you are considered to be in poverty. The poverty threshold is not a fixed amount but changes with time as the economy changes. THe poverty threshold for an individual under 65 years old can be modeled by: , where is the number of years since 1900 and is the poverty threshold in dollars for an individual under 65 years old. Use this model to answer the following questions.     What was the poverty threshold in 2000?      Calculate and interpret the result in terms of the poverty threshold.      Without graphing , state the year in which the poverty threshold was at a minimum. Explain how you know this.      In what year was the poverty threshold equal to the value of the proverty threshold in 1980?       Alice and Bob are heaving water balloons from the roof of a building at unsuspecting classmates below. THe height of Alice's balloon can be modeled by , where is the time in seconds since the balloon was thrown and is the height of the balloon in feet. The height of Bob's balloon can be modeled by . Use these models to answer the following questions.     What are the values of and ? What does this mean in everyday terms?      Without graphing either of these two functions, state the time at which each water balloon reaches its highest point, and determine what those highest points are.      You should have discovered that Bob's balloon goes higher than Alice's. At what time does Bob's balloon return to the height from which it was released? Find this time without doing any algebra.      which balloon hits the ground first? And what are the times when each balloon hits the ground?     "
+},
+{
+  "id": "activities-40-2",
+  "level": "2",
+  "url": "activities-40.html#activities-40-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  If your income level is less than a certain amount called the poverty threshold, you are considered to be in poverty. The poverty threshold is not a fixed amount but changes with time as the economy changes. THe poverty threshold for an individual under 65 years old can be modeled by: , where is the number of years since 1900 and is the poverty threshold in dollars for an individual under 65 years old. Use this model to answer the following questions.     What was the poverty threshold in 2000?      Calculate and interpret the result in terms of the poverty threshold.      Without graphing , state the year in which the poverty threshold was at a minimum. Explain how you know this.      In what year was the poverty threshold equal to the value of the proverty threshold in 1980?    "
 },
 {
   "id": "activities-40-3",
   "level": "2",
   "url": "activities-40.html#activities-40-3",
   "type": "Worksheet Exercise",
-  "number": "1",
-  "title": "",
-  "body": "  First evaluate the log equation using Desmos when needed. Then complete the rest of each row.         Logarithm  Base  Argument (answer of an exponential)  Exponential Form    _________       _________       _________       =_________       =_________       =_________ (common log)       =_______________ (natural log)       "
-},
-{
-  "id": "activities-40-4",
-  "level": "2",
-  "url": "activities-40.html#activities-40-4",
-  "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
-  "body": "  Use the following properties to evaluate the logs. Remember: Logs are _______________.        Use what you know about exponent properties to explain why this is true.         Use what you know about exponent properties to explain why this is true.         Use what you know about exponent properties to explain why this is true.    "
-},
-{
-  "id": "activities-40-5-1",
-  "level": "2",
-  "url": "activities-40.html#activities-40-5-1",
-  "type": "Worksheet Exercise",
-  "number": "3",
-  "title": "",
-  "body": "  Evaluate the following logs.                               "
-},
-{
-  "id": "activities-40-5-2",
-  "level": "2",
-  "url": "activities-40.html#activities-40-5-2",
-  "type": "Worksheet Exercise",
-  "number": "4",
-  "title": "",
-  "body": "  Convert from an exponential to a log.                        "
-},
-{
-  "id": "activities-40-6-1",
-  "level": "2",
-  "url": "activities-40.html#activities-40-6-1",
-  "type": "Worksheet Exercise",
-  "number": "5",
-  "title": "",
-  "body": "  The most important phrase in learning logs are _________________.  Keeping in mind that logs are exponents, convert these exponentials to logs.      as a log:       as a natural log:       as an exponential:       as an exponential:    "
+  "body": "  Alice and Bob are heaving water balloons from the roof of a building at unsuspecting classmates below. THe height of Alice's balloon can be modeled by , where is the time in seconds since the balloon was thrown and is the height of the balloon in feet. The height of Bob's balloon can be modeled by . Use these models to answer the following questions.     What are the values of and ? What does this mean in everyday terms?      Without graphing either of these two functions, state the time at which each water balloon reaches its highest point, and determine what those highest points are.      You should have discovered that Bob's balloon goes higher than Alice's. At what time does Bob's balloon return to the height from which it was released? Find this time without doing any algebra.      which balloon hits the ground first? And what are the times when each balloon hits the ground?    "
 },
 {
   "id": "activities-41",
@@ -2013,35 +2022,17 @@ var ptx_lunr_docs = [
   "url": "activities-41.html",
   "type": "Worksheet",
   "number": "",
-  "title": "LT16  Quadratic Applications",
-  "body": " LT16 Quadratic Applications     As a group, discuss what each question is asking, and what the independent and dependent variables are. Then set up the equation and solve it. Be sure to answer in a complete sentence that includes the value(s) you found and their meaning in the context of the problem. Before moving on, compare your answers and make sure everyone in your group understands the problem and the solution.     Juan is looking to install sod in the back yard of a newly built house. The rectangular area is . Determine the length and width of the land to place the new sod lawn if the length is m and the width is m.      One side of a rectangle is 5 meters longer than the other. If the area of the rectangle is 60 square meters, find the dimensions of the rectangle.       You are going to be comparing the motion of two people jumping into a pool from the same height. Fred flops into a pool from a platform that is 18.75 feet above the water. His height above the water, in feet, after seconds is given by the equation . Gina flops into the same pool from the same platform. Her height above the water, in feet, after seconds is given by the equation .     What is the highest height that Fred reaches? When does he reach it?      How long will it take for Fred to hit the water?      What is the highest height that Gina reaches? When does she reach it?      How long will it take for Gina to hit the water?         You decide to make your own video of a trick basketball shot to post on YouTube. You have a portable basketball hoop that is 10 feet high. You talk your building manager into letting you shoot the ball off the edge of the roof of the building. When you release the ball, it will be 50 feet high. After doing some caluclatons, you find the path of the ball will travel when you shoot it can be modeled by the equation . The ball goes through the center of the hoop.    Image of a basketball hoop and a building with a ball in the air.      sketch the graph of the function and label, as ordered pairs, the items in the picture on your graph. 1. Label the height of the top of the building. 2. Label the maximum height of the ball. 3. Label height of the basketball hoop      How far from the building should you place the center of your basketball hoop so that the ball goes through the center of the hoop? Please write your sentence answer to the nearest tenth.      How high is the basketball at its highest point? Please write your sentence answer to the nearest tenth.      "
+  "title": "LT 16 Fountain Application",
+  "body": " LT 16 Fountain Application  Show me your acievement, and the knowledge will give me courage for mine.\"  Ayn Rand, The Fountainhead, 1943      Streams of water travel in parabolas. A sculptor is designing a fountain in which there will be a strong stream of water that shoots from a point 5 feet up, and is supposed to reach a height of 40 feet when it is 30 fett away from the spout horizontally. For each question, please explain your reasoning.    Image of a fountain with water shooting up and falling back down.       Write a quadratic function that models the path of the water stream. What does the x represent? What does the y (or ) represent?      Find the x-intercepts for the graph of your equation. What do they mean for the fountain?      How far away from the spout will the water hit the ground?      The sculptor decides he doesn't want the water to hit the ground, but to land like a wll-aimed loogie in a baseball mitt sculpture that is ten feet off the ground. How far away should the mit be placed from the spout?      On the back, sketch what the completed fountain that might look like, with distances labeled.     "
 },
 {
-  "id": "activities-41-2-1",
+  "id": "activities-41-3",
   "level": "2",
-  "url": "activities-41.html#activities-41-2-1",
+  "url": "activities-41.html#activities-41-3",
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  As a group, discuss what each question is asking, and what the independent and dependent variables are. Then set up the equation and solve it. Be sure to answer in a complete sentence that includes the value(s) you found and their meaning in the context of the problem. Before moving on, compare your answers and make sure everyone in your group understands the problem and the solution.     Juan is looking to install sod in the back yard of a newly built house. The rectangular area is . Determine the length and width of the land to place the new sod lawn if the length is m and the width is m.      One side of a rectangle is 5 meters longer than the other. If the area of the rectangle is 60 square meters, find the dimensions of the rectangle.    "
-},
-{
-  "id": "activities-41-2-2",
-  "level": "2",
-  "url": "activities-41.html#activities-41-2-2",
-  "type": "Worksheet Exercise",
-  "number": "2",
-  "title": "",
-  "body": "  You are going to be comparing the motion of two people jumping into a pool from the same height. Fred flops into a pool from a platform that is 18.75 feet above the water. His height above the water, in feet, after seconds is given by the equation . Gina flops into the same pool from the same platform. Her height above the water, in feet, after seconds is given by the equation .     What is the highest height that Fred reaches? When does he reach it?      How long will it take for Fred to hit the water?      What is the highest height that Gina reaches? When does she reach it?      How long will it take for Gina to hit the water?    "
-},
-{
-  "id": "activities-41-3-1",
-  "level": "2",
-  "url": "activities-41.html#activities-41-3-1",
-  "type": "Worksheet Exercise",
-  "number": "3",
-  "title": "",
-  "body": "  You decide to make your own video of a trick basketball shot to post on YouTube. You have a portable basketball hoop that is 10 feet high. You talk your building manager into letting you shoot the ball off the edge of the roof of the building. When you release the ball, it will be 50 feet high. After doing some caluclatons, you find the path of the ball will travel when you shoot it can be modeled by the equation . The ball goes through the center of the hoop.    Image of a basketball hoop and a building with a ball in the air.      sketch the graph of the function and label, as ordered pairs, the items in the picture on your graph. 1. Label the height of the top of the building. 2. Label the maximum height of the ball. 3. Label height of the basketball hoop      How far from the building should you place the center of your basketball hoop so that the ball goes through the center of the hoop? Please write your sentence answer to the nearest tenth.      How high is the basketball at its highest point? Please write your sentence answer to the nearest tenth.    "
+  "body": "   Streams of water travel in parabolas. A sculptor is designing a fountain in which there will be a strong stream of water that shoots from a point 5 feet up, and is supposed to reach a height of 40 feet when it is 30 fett away from the spout horizontally. For each question, please explain your reasoning.    Image of a fountain with water shooting up and falling back down.       Write a quadratic function that models the path of the water stream. What does the x represent? What does the y (or ) represent?      Find the x-intercepts for the graph of your equation. What do they mean for the fountain?      How far away from the spout will the water hit the ground?      The sculptor decides he doesn't want the water to hit the ground, but to land like a wll-aimed loogie in a baseball mitt sculpture that is ten feet off the ground. How far away should the mit be placed from the spout?      On the back, sketch what the completed fountain that might look like, with distances labeled.    "
 },
 {
   "id": "activities-42",
@@ -2049,17 +2040,35 @@ var ptx_lunr_docs = [
   "url": "activities-42.html",
   "type": "Worksheet",
   "number": "",
-  "title": "LT 16 Fountain Application",
-  "body": " LT 16 Fountain Application  Show me your acievement, and the knowledge will give me courage for mine.\"  Ayn Rand, The Fountainhead, 1943      Streams of water travel in parabolas. A sculptor is designing a fountain in which there will be a strong stream of water that shoots from a point 5 feet up, and is supposed to reach a height of 40 feet when it is 30 fett away from the spout horizontally. For each question, please explain your reasoning.    Image of a fountain with water shooting up and falling back down.       Write a quadratic function that models the path of the water stream. What does the x represent? What does the y (or ) represent?      Find the x-intercepts for the graph of your equation. What do they mean for the fountain?      How far away from the spout will the water hit the ground?      The sculptor decides he doesn't want the water to hit the ground, but to land like a wll-aimed loogie in a baseball mitt sculpture that is ten feet off the ground. How far away should the mit be placed from the spout?      On the back, sketch what the completed fountain that might look like, with distances labeled.     "
+  "title": "LT16  Quadratic Applications",
+  "body": " LT16 Quadratic Applications     As a group, discuss what each question is asking, and what the independent and dependent variables are. Then set up the equation and solve it. Be sure to answer in a complete sentence that includes the value(s) you found and their meaning in the context of the problem. Before moving on, compare your answers and make sure everyone in your group understands the problem and the solution.     Juan is looking to install sod in the back yard of a newly built house. The rectangular area is . Determine the length and width of the land to place the new sod lawn if the length is m and the width is m.      One side of a rectangle is 5 meters longer than the other. If the area of the rectangle is 60 square meters, find the dimensions of the rectangle.       You are going to be comparing the motion of two people jumping into a pool from the same height. Fred flops into a pool from a platform that is 18.75 feet above the water. His height above the water, in feet, after seconds is given by the equation . Gina flops into the same pool from the same platform. Her height above the water, in feet, after seconds is given by the equation .     What is the highest height that Fred reaches? When does he reach it?      How long will it take for Fred to hit the water?      What is the highest height that Gina reaches? When does she reach it?      How long will it take for Gina to hit the water?         You decide to make your own video of a trick basketball shot to post on YouTube. You have a portable basketball hoop that is 10 feet high. You talk your building manager into letting you shoot the ball off the edge of the roof of the building. When you release the ball, it will be 50 feet high. After doing some caluclatons, you find the path of the ball will travel when you shoot it can be modeled by the equation . The ball goes through the center of the hoop.    Image of a basketball hoop and a building with a ball in the air.      sketch the graph of the function and label, as ordered pairs, the items in the picture on your graph. 1. Label the height of the top of the building. 2. Label the maximum height of the ball. 3. Label height of the basketball hoop      How far from the building should you place the center of your basketball hoop so that the ball goes through the center of the hoop? Please write your sentence answer to the nearest tenth.      How high is the basketball at its highest point? Please write your sentence answer to the nearest tenth.      "
 },
 {
-  "id": "activities-42-3",
+  "id": "activities-42-2-1",
   "level": "2",
-  "url": "activities-42.html#activities-42-3",
+  "url": "activities-42.html#activities-42-2-1",
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "   Streams of water travel in parabolas. A sculptor is designing a fountain in which there will be a strong stream of water that shoots from a point 5 feet up, and is supposed to reach a height of 40 feet when it is 30 fett away from the spout horizontally. For each question, please explain your reasoning.    Image of a fountain with water shooting up and falling back down.       Write a quadratic function that models the path of the water stream. What does the x represent? What does the y (or ) represent?      Find the x-intercepts for the graph of your equation. What do they mean for the fountain?      How far away from the spout will the water hit the ground?      The sculptor decides he doesn't want the water to hit the ground, but to land like a wll-aimed loogie in a baseball mitt sculpture that is ten feet off the ground. How far away should the mit be placed from the spout?      On the back, sketch what the completed fountain that might look like, with distances labeled.    "
+  "body": "  As a group, discuss what each question is asking, and what the independent and dependent variables are. Then set up the equation and solve it. Be sure to answer in a complete sentence that includes the value(s) you found and their meaning in the context of the problem. Before moving on, compare your answers and make sure everyone in your group understands the problem and the solution.     Juan is looking to install sod in the back yard of a newly built house. The rectangular area is . Determine the length and width of the land to place the new sod lawn if the length is m and the width is m.      One side of a rectangle is 5 meters longer than the other. If the area of the rectangle is 60 square meters, find the dimensions of the rectangle.    "
+},
+{
+  "id": "activities-42-2-2",
+  "level": "2",
+  "url": "activities-42.html#activities-42-2-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  You are going to be comparing the motion of two people jumping into a pool from the same height. Fred flops into a pool from a platform that is 18.75 feet above the water. His height above the water, in feet, after seconds is given by the equation . Gina flops into the same pool from the same platform. Her height above the water, in feet, after seconds is given by the equation .     What is the highest height that Fred reaches? When does he reach it?      How long will it take for Fred to hit the water?      What is the highest height that Gina reaches? When does she reach it?      How long will it take for Gina to hit the water?    "
+},
+{
+  "id": "activities-42-3-1",
+  "level": "2",
+  "url": "activities-42.html#activities-42-3-1",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  You decide to make your own video of a trick basketball shot to post on YouTube. You have a portable basketball hoop that is 10 feet high. You talk your building manager into letting you shoot the ball off the edge of the roof of the building. When you release the ball, it will be 50 feet high. After doing some caluclatons, you find the path of the ball will travel when you shoot it can be modeled by the equation . The ball goes through the center of the hoop.    Image of a basketball hoop and a building with a ball in the air.      sketch the graph of the function and label, as ordered pairs, the items in the picture on your graph. 1. Label the height of the top of the building. 2. Label the maximum height of the ball. 3. Label height of the basketball hoop      How far from the building should you place the center of your basketball hoop so that the ball goes through the center of the hoop? Please write your sentence answer to the nearest tenth.      How high is the basketball at its highest point? Please write your sentence answer to the nearest tenth.    "
 },
 {
   "id": "activities-43",
