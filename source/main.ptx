@@ -87,7 +87,7 @@
       <xi:include href="./activities/activity-LT15-IntroLogs.ptx"/>
       <xi:include href="./activities/activity-LT16-DiscoveryApps.ptx"/>
       <xi:include href="./activities/activity-LT16-FountainApp.ptx"/>
-      <xi:include href="./activities/activity-LT16-QuadApp.ptx"/>
+      <xi:include href="./activities/activity-LT16-QuadApp.ptx"/>"
       <xi:include href="./activities/activity-LT17-QuadRegression-C.ptx"/> 
       
     </chapter>

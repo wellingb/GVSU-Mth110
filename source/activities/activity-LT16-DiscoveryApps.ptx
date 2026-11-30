@@ -3,7 +3,7 @@
     <exercise>
         <introduction>
             <p>
-                If your income level is less than a certain amount called the poverty threshold, you are considered to be in poverty. The poverty threshold is not a fixed amount but changes with time as the economy changes.  THe poverty threshold for an individual under 65 years old can be modeled by: <m>P(t)=4.95(t-57)^2+1406</m>, where <m>t</m> is the number of years since 1900 and <m>P(t)</m> is the poverty threshold in dollars for an individual under 65 years old.  Use this model to answer the following questions.   
+                If your income level is less than a certain amount called the poverty threshold, you are considered to be in poverty. The poverty threshold is not a fixed amount but changes with time as the economy changes.  THe poverty threshold for an individual under 65 years old can be modeled by: <me>P(t)=4.95(t-57)^2+1406</me>, where <m>t</m> is the number of years since 1900 and <m>P(t)</m> is the poverty threshold in dollars for an individual under 65 years old.  Use this model to answer the following questions.   
             </p>
         </introduction>
         <task workspace="0.01in">
@@ -33,8 +33,9 @@
     </exercise>
     <exercise>
         <introduction>
-            <p>
-                Alice and Bob are heaving water balloons from the roof of a building at unsuspecting classmates below.  THe height of Alice's balloon can be modeled by <m>h(t)=-16t^2+400</m>, where <m>t</m> is the time in seconds since the balloon was thrown and <m>h(t)</m> is the height of the balloon in feet.  The height of Bob's balloon can be modeled by <m>h(t)=-16(t-1)^2+416</m>.  Use these models to answer the following questions.
+            <p> 
+                Alice and Bob are heaving water balloons from the roof of a building at unsuspecting classmates below.  
+                The height of Alice's balloon and Bob's balloon can respectively be modeled by <me>A(t)=-16t^2+400</me>,   <me>B(t)=-16(t-1)^2+416</me>, where <m>t</m> is the time in seconds, and <m>A(t)</m> and <m>B(t)</m> are the heights of the balloons in feet. Use these models to answer the following questions.
             </p>
         </introduction>
         <task workspace="0.01in">
@@ -58,7 +59,7 @@
         </task>
         <task workspace="0.01in">
             <statement>
-                <p>which balloon hits the ground first?  And what are the times when each balloon hits the ground?</p>
+                <p>Which balloon hits the ground first?  And what are the times when each balloon hits the ground?</p>
             </statement>
         </task>
     </exercise>

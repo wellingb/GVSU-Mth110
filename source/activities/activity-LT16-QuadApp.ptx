@@ -9,12 +9,12 @@
       </introduction>
       <task workspace="0.01in">
         <statement>
-          <p>Juan is looking to install sod in the back yard of a newly built house. The rectangular area is <m>160\text{ m}^2</m>. Determine the length and width of the land to place the new sod lawn if the length is <m>x+3</m> m and the width is <m>x-3</m> m.</p>
+          <p>Juan is looking to install sod in the back yard of a newly built house. The rectangular area is <m>160\text{ m}^2</m>. Determine the length and width of the land to place the new sod lawn if the length is <m>x+3</m> meters and the width is <m>x-3</m> meters.</p>
         </statement>
       </task>
       <task workspace="0.01in">
         <statement>
-          <p>One side of a rectangle is 5 meters longer than the other. If the area of the rectangle is 60 square meters, find the dimensions of the rectangle.</p>
+          <p>One side of a rectangle is 4 meters longer than the other. If the area of the rectangle is 60 square meters, find the dimensions of the rectangle.</p>
         </statement>
       </task>
     </exercise>
@@ -60,7 +60,7 @@
       
       <task workspace="0.01in">
         <statement>
-          <p>sketch the graph of the function and label, as ordered pairs, the items in the picture on your graph.  1. Label the height of the top of the building. 2. Label the maximum height of the ball. 3. Label height of the basketball hoop</p>
+          <p>Use thegraph of the function above and label the following, as ordered pairs, on the picture for your graph.  1. Label the height of the top of the building. 2. Label the maximum height of the ball. 3. Label height of the basketball hoop</p>
         </statement>
       </task>
       <task workspace="0.01in">
