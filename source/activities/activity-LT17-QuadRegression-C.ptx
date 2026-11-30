@@ -78,5 +78,12 @@
       <p>The value <m>c = 45</m> is the predicted score for a student who studies 0 hours. It's plausible that someone could earn some points without studying, but the model is based on data from 1 to 5 hours, so it's an extrapolation.</p>
     </answer>
   </task>
+  <task workspace="0.01in">
+    <statement>
+      <p>
+        What does the point (9.66,0) mean in this context? Is this a reasonable answer to the problem?  Why or why not?
+      </p>
+    </statement>
+  </task>
 </exercise>
 </worksheet>
