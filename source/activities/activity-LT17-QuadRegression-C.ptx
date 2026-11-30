@@ -84,6 +84,9 @@
         What does the point (9.66,0) mean in this context? Is this a reasonable answer to the problem?  Why or why not?
       </p>
     </statement>
+    <answer>
+      <p>The point (9.66,0) represents the x-intercept of the quadratic function, indicating the number of hours of study that would result in a predicted exam score of 0. This is not a reasonable answer in this context, as it suggests that studying for 9.66 hours would result in a score of 0, which contradicts the positive relationship between study time and exam performance indicated by the data.</p>
+    </answer>
   </task>
 </exercise>
 </worksheet>
